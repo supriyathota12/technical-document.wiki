@@ -1,3 +1,6 @@
-Welcome to the myrepo1 wiki!
-# software documentation
-**sw**
+# Technical documentation
+## Software documentation
+### MyDocument
+| Info | Description |
+--- | ---
+| First page | This is first page |
