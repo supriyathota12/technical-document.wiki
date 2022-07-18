@@ -1,3 +1,8 @@
+# Table of content
+1. [Title](#technical-documentation)
+2. [Sub title](#software-documentation)
+3. [Topic](#mydocument)
+
 # Technical documentation
 ## Software documentation
 ### MyDocument
